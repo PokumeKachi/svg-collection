@@ -24,8 +24,8 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      inkscape:zoom="0.63944229"
-     inkscape:cx="154.82241"
-     inkscape:cy="283.84109"
+     inkscape:cx="357.34265"
+     inkscape:cy="283.8411"
      inkscape:window-width="1280"
      inkscape:window-height="660"
      inkscape:window-x="0"
@@ -47,7 +47,7 @@
      id="layer1"
      inkscape:groupmode="layer">
     <path
-       style="fill:#9d7161;fill-opacity:1;stroke-width:0.108016"
+       style="display:inline;fill:#9d7161;fill-opacity:1;stroke-width:0.108016"
        d="m 0,135.46667 h 90.311113 l 45.155557,-12.7 L 67.733335,103.71666 135.46667,84.666667 45.155558,101.6 90.311113,118.53333 Z"
        id="path13"
        sodipodi:nodetypes="cccccccc" />
@@ -61,7 +61,7 @@
          d="m 33.866547,50.799856 a 25.4,25.4 0 0 0 -25.4000002,25.4 25.4,25.4 0 0 0 5.8740602,16.245003 L -1.198599e-4,135.46652 H 67.733213 L 53.392487,92.444859 a 25.4,25.4 0 0 0 5.87406,-16.245003 25.4,25.4 0 0 0 -25.4,-25.4 z" />
     </g>
     <path
-       style="fill:#3e2c42;fill-opacity:1;stroke-width:0.52928"
+       style="fill:#33647e;fill-opacity:1;stroke-width:0.52928"
        d="M 16.933333,84.666667 0,135.46667 H 67.733333 L 50.8,84.666667 Z"
        id="path11"
        sodipodi:nodetypes="ccccc" />
