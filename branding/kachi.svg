@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+
+  <!-- Outer full ring: r=240, stroke=32 (covers A1 + outer upper-left + outer lower-left) -->
+  <circle cx="256" cy="256" r="240" fill="none" stroke="#000000" stroke-width="32"/>
+
+  <!-- Left half ring: r=208, stroke=32 (B1 + B2 combined; right half left white = A2) -->
+  <path d="M256,48 A208,208 0 0,0 48,256 A208,208 0 0,0 256,464"
+        fill="none" stroke="#000000" stroke-width="32"/>
+
+  <!-- A3: solid black right semicircle, r=176 -->
+  <path d="M256,80 A176,176 0 0,1 256,432 Z" fill="#000000"/>
+</svg>

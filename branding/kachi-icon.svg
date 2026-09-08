@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 135.46666 135.46667"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="kachi-icon.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="false"
+     inkscape:zoom="0.79783478"
+     inkscape:cx="258.82552"
+     inkscape:cy="247.54499"
+     inkscape:window-width="1280"
+     inkscape:window-height="660"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path1"
+       style="display:none;fill:#000000;stroke:none;stroke-width:0.132292"
+       d="M 67.799479,0.06614583 A 67.73333,67.73333 0 0 0 0.06614583,67.799479 67.73333,67.73333 0 0 0 67.799479,135.53281 67.73333,67.73333 0 0 0 135.53281,67.799479 67.73333,67.73333 0 0 0 67.799479,0.06614583 Z M 67.733333,8.5245443 A 59.208847,59.208847 0 0 1 126.94212,67.733333 59.208847,59.208847 0 0 1 67.733333,126.94212 59.208847,59.208847 0 0 1 8.5245443,67.733333 59.208847,59.208847 0 0 1 67.733333,8.5245443 Z" />
+    <path
+       id="path7"
+       style="fill:#000000;stroke:none;stroke-width:0.131343"
+       d="M 66.699799,0 A 66.699796,67.799541 0 0 0 0,67.733333 H 8.3293329 A 58.305387,59.266725 0 0 1 66.634662,8.4666668 58.305387,59.266725 0 0 1 67.733333,8.4770122 V 0.00827631 A 66.699796,67.799541 0 0 0 66.699799,0 Z" />
+    <path
+       id="path10"
+       style="fill:#000000;stroke:none;stroke-width:0.131343"
+       d="m 0,68.766868 a 67.799541,66.699796 0 0 0 67.733336,66.699802 v -8.32933 A 59.266725,58.305387 0 0 1 8.46667,68.832005 59.266725,58.305387 0 0 1 8.47697,67.733334 H 0.00823 a 67.799541,66.699796 0 0 0 -0.008,1.033534 z" />
+    <path
+       id="path11"
+       style="fill:#000000;stroke:none;stroke-width:0.131343"
+       d="M 1.033534,67.733333 A 66.699796,67.799541 0 0 0 67.733333,0 H 59.404 A 58.305387,59.266725 0 0 1 1.098671,59.266666 58.305387,59.266725 0 0 1 0,59.256321 v 8.468736 a 66.699796,67.799541 0 0 0 1.033534,0.0083 z" />
+    <path
+       id="path12"
+       style="fill:#000000;stroke:none;stroke-width:0.131343"
+       d="M 67.733336,134.43314 A 67.799541,66.699796 0 0 0 0,67.733334 v 8.32933 a 59.266725,58.305387 0 0 1 59.266666,58.305336 59.266725,58.305387 0 0 1 -0.0103,1.09867 h 8.46874 a 67.799541,66.699796 0 0 0 0.008,-1.03353 z" />
+    <path
+       id="rect10"
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.132292"
+       d="M 67.733333 0 L 67.733333 135.46667 L 102.64231 135.46667 A 76.199997 76.199997 0 0 0 135.46667 102.64231 L 135.46667 32.824353 A 76.199997 76.199997 0 0 0 102.64231 0 L 67.733333 0 z " />
+    <path
+       id="path8"
+       style="fill:#ffffff;stroke:none;stroke-width:0.131343;fill-opacity:1"
+       d="M 135.46667,66.699799 A 67.799541,66.699796 0 0 0 67.733333,0 V 8.3293329 A 59.266725,58.305387 0 0 1 127,66.634662 a 59.266725,58.305387 0 0 1 -0.0103,1.098671 h 8.46874 a 67.799541,66.699796 0 0 0 0.008,-1.033534 z" />
+    <path
+       id="path9"
+       style="fill:#ffffff;stroke:none;stroke-width:0.131343;fill-opacity:1"
+       d="M 68.766869,135.46667 A 66.699796,67.799541 0 0 0 135.46667,67.733333 h -8.32933 A 58.305387,59.266725 0 0 1 68.832006,127 58.305387,59.266725 0 0 1 67.733335,126.9897 v 8.46874 a 66.699796,67.799541 0 0 0 1.033534,0.008 z" />
+  </g>
+</svg>
