@@ -7,8 +7,8 @@
    viewBox="0 0 68.791669 68.791669"
    version="1.1"
    id="svg1"
-   sodipodi:docname="Nguyen Cao Long Khanh + Nguyen Duc Bao Nam - 10A1.svg"
-   inkscape:version="1.3.2 (091e20ef0f, 2023-11-25, custom)"
+   sodipodi:docname="logo.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -24,15 +24,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      inkscape:document-units="mm"
-     inkscape:zoom="1.4142136"
-     inkscape:cx="272.23611"
-     inkscape:cy="215.66757"
-     inkscape:window-width="1920"
-     inkscape:window-height="1080"
+     inkscape:zoom="2.7566117"
+     inkscape:cx="93.049015"
+     inkscape:cy="98.853242"
+     inkscape:window-width="1912"
+     inkscape:window-height="1040"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1"
+     inkscape:current-layer="g17"
      showguides="true" />
   <defs
      id="defs1">
@@ -265,14 +265,14 @@
          y="49.874821"
          id="text15"><tspan
            sodipodi:role="line"
-           id="tspan14"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:C059;-inkscape-font-specification:C059;fill:#319b32;fill-opacity:1;stroke:none;stroke-width:0.0264583;stroke-dasharray:none;stroke-opacity:1"
            x="15.972945"
-           y="49.874821">THPT VL</tspan><tspan
+           y="49.874821"
+           id="tspan1">THPTVL</tspan><tspan
            sodipodi:role="line"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Hack;-inkscape-font-specification:Hack;fill:#319b32;fill-opacity:1;stroke:none;stroke-width:0.0264583;stroke-dasharray:none;stroke-opacity:1"
            x="15.972945"
-           y="61.257771"
+           y="61.390423"
            id="tspan15" /></text>
       <text
          xml:space="preserve"
@@ -284,11 +284,11 @@
            id="tspan16"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:C059;-inkscape-font-specification:C059;fill:#e6ffe6;fill-opacity:1;stroke:none;stroke-width:0.0264583;stroke-dasharray:none;stroke-opacity:1"
            x="15.460789"
-           y="49.874821">THPT VL</tspan><tspan
+           y="49.874821">THPTVL</tspan><tspan
            sodipodi:role="line"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Hack;-inkscape-font-specification:Hack;fill:#e6ffe6;fill-opacity:1;stroke:none;stroke-width:0.0264583;stroke-dasharray:none;stroke-opacity:1"
            x="15.460789"
-           y="61.257771"
+           y="61.390423"
            id="tspan17" /></text>
     </g>
     <g
